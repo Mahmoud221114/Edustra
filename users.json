@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "name": "أحمد المدرس",
+    "email": "teacher@test.com",
+    "password": "123",
+    "role": "teacher"
+  }
+]
